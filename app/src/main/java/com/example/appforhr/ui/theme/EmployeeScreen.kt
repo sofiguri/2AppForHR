@@ -2,7 +2,6 @@ package com.example.appforhr.ui.theme
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.material.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -33,7 +32,7 @@ fun EmployeesScreen(
             .padding(16.dp)
     ) {
 
-        Text("Сотрудники", style = MaterialTheme.typography.h5)
+        Text("Сотрудники ВСЕ", style = MaterialTheme.typography.h5)
 
         Spacer(modifier = Modifier.height(16.dp))
 
