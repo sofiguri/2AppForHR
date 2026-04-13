@@ -577,7 +577,7 @@ fun LoginScreen(
 
             // Футер
             Text(
-                text = "© 2026 Guryanova Sophia PI22-2",
+                text = "© 2026 Гурьянова Софья ПИ22-2",
                 style = MaterialTheme.typography.caption.copy(
                     color = darkPurple.copy(alpha = 0.5f),
                     fontWeight = FontWeight.Medium
